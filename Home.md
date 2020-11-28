@@ -1,1 +1,1 @@
-Welcome to the mentorbot wiki!
+Welcome to the mentorbot wiki! Go to ["Server Setup"](https://github.com/codeRIT/mentorbot/wiki/Server-Setup) for a quick guide on how mentorbot works, or to ["Commands"](https://github.com/codeRIT/mentorbot/wiki/Commands) to learn about the various commands.
